@@ -1,0 +1,11 @@
+{% extends 'stores/base.html' %}
+{% load static %}
+{% block content %}
+<link rel="stylesheet" href="{% static 'stores/signup.css' %}">
+<h2>Signup</h2>
+<form method="post">
+  {% csrf_token %}
+  {{ form.as_p }}
+  <button type="submit">Register</button>
+</form>
+{% endblock %}

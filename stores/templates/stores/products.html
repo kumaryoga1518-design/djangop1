@@ -1,0 +1,29 @@
+
+{% extends 'stores/base.html' %}
+{% load static %}
+
+{% block content %}
+<link rel="stylesheet" href="{% static 'stores/product.css' %}">
+<section class="product-list">
+  <h2>Home Appliances</h2>
+
+  {% if products %}
+    <div class="grid">
+      {% for product in products %}
+        <div class="card">
+          <img src="{{ product.image.url }}" alt="{{ product.name }}">
+          <h3>{{ product.name }}</h3>
+          <p class="price">₹{{ product.price }}</p>
+          <p class="desc">{{ product.description|truncatewords:15 }}</p>
+         <form method="post" action="{% url 'add_to_cart' product.id %}">
+        {% csrf_token %}
+        <button type="submit" class="add-cart-btn">Add to Cart</button>
+      </form>
+        </div>
+      {% endfor %}
+    </div>
+  {% else %}
+    <p>No products available at the moment.</p>
+  {% endif %}
+</section>
+{% endblock %}

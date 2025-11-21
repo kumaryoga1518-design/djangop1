@@ -1,0 +1,28 @@
+{% extends 'stores/base.html' %}
+{% load static %}
+{% block content %}
+<link rel="stylesheet" href="{% static 'stores/home.css' %}">
+
+<div class="hero-section">
+  <h1>Welcome to eShops</h1>
+  <p>Your one-stop shop for premium home appliances</p>
+</div>
+
+<div class="product-grid">
+  {% for product in products %}
+  <div class="product-card">
+    <img src="{{ product.image.url }}" alt="{{ product.name }}">
+    <h3>{{ product.name }}</h3>
+    <p class="price">₹{{ product.price }}</p>
+    <p>{{ product.description|truncatewords:15 }}</p>
+    <form method="post" action="{% url 'add_to_cart' product.id %}">
+      {% csrf_token %}
+      <input type="hidden" name="product_id" value="{{ product.id }}">
+      <button type="submit" class="add-cart-btn">Add to Cart</button>
+    </form>
+  </div>
+  {% empty %}
+  <p>No products available at the moment.</p>
+  {% endfor %}
+</div>
+{% endblock %}

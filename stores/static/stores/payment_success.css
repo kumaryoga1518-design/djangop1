@@ -1,0 +1,77 @@
+/* stores/payment_success.css */
+
+.payment-success-container {
+    max-width: 600px;
+    margin: 50px auto;
+    padding: 30px;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.payment-success-container h1 {
+    font-size: 2rem;
+    color: #2e7d32; /* green tone for success */
+    margin-bottom: 20px;
+}
+
+.payment-success-container p {
+    font-size: 1rem;
+    color: #333;
+    margin: 10px 0;
+}
+
+.payment-success-container .btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 24px;
+    background: #2e7d32;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: 600;
+    transition: background 0.3s ease;
+}
+
+.payment-success-container .btn:hover {
+    background: #1b5e20;
+}
+
+/* 🎯 Responsive Design */
+@media (max-width: 768px) {
+    .payment-success-container {
+        margin: 20px;
+        padding: 20px;
+    }
+
+    .payment-success-container h1 {
+        font-size: 1.6rem;
+    }
+
+    .payment-success-container p {
+        font-size: 0.95rem;
+    }
+
+    .payment-success-container .btn {
+        width: 100%;
+        padding: 14px;
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .payment-success-container {
+        margin: 10px;
+        padding: 15px;
+    }
+
+    .payment-success-container h1 {
+        font-size: 1.4rem;
+    }
+
+    .payment-success-container p {
+        font-size: 0.9rem;
+    }
+}

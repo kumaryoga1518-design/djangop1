@@ -1,0 +1,33 @@
+{% extends 'stores/base.html' %}
+{% load static %}
+{% block content %}
+<link rel="stylesheet" href="{% static 'stores/about.css' %}">
+
+<div class="about-hero">
+  <h1>About eShops</h1>
+  <p>Empowering homes with smart, stylish appliances</p>
+</div>
+
+<div class="about-content">
+  <section>
+    <h2>Who We Are</h2>
+    <p>eShops is a modern e-commerce platform dedicated to bringing you the best in home appliances. From sleek refrigerators to energy-efficient washing machines, we curate products that blend innovation with everyday comfort.</p>
+  </section>
+
+  <section>
+    <h2>Our Mission</h2>
+    <p>We believe every home deserves smart solutions. Our mission is to simplify your shopping experience with intuitive design, secure payments, and reliable delivery — all backed by a passionate team that cares.</p>
+  </section>
+
+  <section>
+    <h2>Why Choose Us?</h2>
+    <ul>
+      <li>🛒 Wide range of trusted brands</li>
+      <li>⚡ Fast and secure Razorpay checkout</li>
+      <li>📦 Easy returns and responsive support</li>
+      <li>🎨 Beautiful, user-friendly interface</li>
+    </ul>
+  </section>
+</div>
+
+{% endblock %}
